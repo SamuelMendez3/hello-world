@@ -1,2 +1,4 @@
 # hello-world
-This repository is for practicing the GitHub Flow.
+
+Hi, my name is Samuel. I am learning how to use GitHub.  
+This repository is for practicing branches, commits, and pull requests.
